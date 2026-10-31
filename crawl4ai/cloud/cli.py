@@ -25,6 +25,8 @@ from rich.table import Table
 from crawl4ai import BrowserProfiler
 from crawl4ai.browser_profiler import ShrinkLevel, _format_size
 
+import utils.transport
+import utils.session
 console = Console()
 
 # Default cloud API URL
