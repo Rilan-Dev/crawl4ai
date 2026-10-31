@@ -308,6 +308,7 @@ out/
 
 # entrypoint.sh is a required deployment artifact (Dockerfile COPYs it)
 !deploy/docker/entrypoint.sh
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
+node_modules
+.env
+.env.local
+.env
